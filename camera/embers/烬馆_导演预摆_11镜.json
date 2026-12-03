@@ -1,0 +1,814 @@
+{
+  "format": "ash-shot-book",
+  "version": 1,
+  "active": "075",
+  "shots": [
+    {
+      "id": "075",
+      "name": "第一叩 · 老人与小徒弟",
+      "group": "今日武馆",
+      "description": "第一声落下。老人已经俯身，孩子还停在半拍前；两双膝和两支香都入画。",
+      "draft": {
+        "name": "第一叩 · 老人与小徒弟",
+        "description": "第一声落下。老人已经俯身，孩子还停在半拍前；两双膝和两支香都入画。",
+        "layout": {
+          "a": {
+            "x": -0.52,
+            "y": -58.58,
+            "z": 0,
+            "dir": 4,
+            "pose": "kneel",
+            "joints": {
+              "armL": 29,
+              "armR": 30,
+              "elbowL": 70,
+              "elbowR": 75,
+              "swingL": -32,
+              "swingR": -32,
+              "lean": 35,
+              "nod": 18
+            }
+          },
+          "b": {
+            "x": 0.17,
+            "y": -59.7,
+            "z": 0,
+            "dir": -4,
+            "pose": "kneel",
+            "joints": {
+              "armL": 29,
+              "armR": 30,
+              "elbowL": 70,
+              "elbowR": 75,
+              "swingL": -32,
+              "swingR": -32,
+              "lean": 9,
+              "nod": 10,
+              "look": -16
+            }
+          },
+          "c": {
+            "x": -6.2,
+            "y": -58.95,
+            "z": 0.9
+          },
+          "t": {
+            "x": 0,
+            "y": -59,
+            "z": 0.68
+          },
+          "mm": 50,
+          "stage": "today",
+          "incense": "pair",
+          "prop": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "state": "off"
+          },
+          "marks": [],
+          "follow": null,
+          "map": {
+            "x": -3.1,
+            "y": -58.975,
+            "scale": 53
+          },
+          "pillarMarks": true
+        },
+        "actor": "a",
+        "guide": false,
+        "match": false
+      },
+      "saved": null
+    },
+    {
+      "id": "076",
+      "name": "第一败 · 铜柱响",
+      "group": "烬馆旧址",
+      "description": "留在撞柱之后。主角背靠 P5 脚边，肩低、手松；另一侧馆主站直，柱子托住主角的轮廓。",
+      "draft": {
+        "name": "第一败 · 铜柱响",
+        "description": "留在撞柱之后。主角背靠 P5 脚边，肩低、手松；另一侧馆主站直，柱子托住主角的轮廓。",
+        "layout": {
+          "a": {
+            "x": 22.02,
+            "y": 30.42,
+            "z": 0,
+            "dir": 156,
+            "pose": "kneel",
+            "joints": {
+              "lean": -20,
+              "tilt": 13,
+              "nod": 28,
+              "armR": 17,
+              "elbowR": 13,
+              "hipL": 62,
+              "kneeL": 138
+            }
+          },
+          "b": {
+            "x": 22.9,
+            "y": 32.1,
+            "z": 0,
+            "dir": 194,
+            "pose": "stand",
+            "joints": {
+              "look": -13,
+              "nod": 8,
+              "twist": -4
+            }
+          },
+          "c": {
+            "x": 26.3,
+            "y": 25.8,
+            "z": 1.05
+          },
+          "t": {
+            "x": 22.28,
+            "y": 31.2,
+            "z": 0.88
+          },
+          "mm": 45,
+          "stage": "ruin",
+          "incense": "off",
+          "prop": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "state": "off"
+          },
+          "marks": [],
+          "follow": null,
+          "map": {
+            "x": 24.29,
+            "y": 28.5,
+            "scale": 53
+          },
+          "pillarMarks": true
+        },
+        "actor": "a",
+        "guide": false,
+        "match": false
+      },
+      "saved": null
+    },
+    {
+      "id": "077",
+      "name": "第二叩 · 跪直",
+      "group": "今日武馆",
+      "description": "沿用第一叩的侧机位。老人刚跪直，孩子侧眼找他的肩线，准备跟上。",
+      "draft": {
+        "name": "第二叩 · 跪直",
+        "description": "沿用第一叩的侧机位。老人刚跪直，孩子侧眼找他的肩线，准备跟上。",
+        "layout": {
+          "a": {
+            "x": -0.52,
+            "y": -58.58,
+            "z": 0,
+            "dir": 4,
+            "pose": "kneel",
+            "joints": {
+              "armL": 29,
+              "armR": 30,
+              "elbowL": 70,
+              "elbowR": 75,
+              "swingL": -32,
+              "swingR": -32,
+              "lean": 4,
+              "nod": 3
+            }
+          },
+          "b": {
+            "x": 0.17,
+            "y": -59.7,
+            "z": 0,
+            "dir": -4,
+            "pose": "kneel",
+            "joints": {
+              "armL": 29,
+              "armR": 30,
+              "elbowL": 70,
+              "elbowR": 75,
+              "swingL": -32,
+              "swingR": -32,
+              "lean": 12,
+              "nod": 0,
+              "look": -38,
+              "twist": -10
+            }
+          },
+          "c": {
+            "x": -6.2,
+            "y": -58.95,
+            "z": 0.9
+          },
+          "t": {
+            "x": 0,
+            "y": -59,
+            "z": 0.68
+          },
+          "mm": 50,
+          "stage": "today",
+          "incense": "pair",
+          "prop": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "state": "off"
+          },
+          "marks": [],
+          "follow": null,
+          "map": {
+            "x": -3.1,
+            "y": -58.975,
+            "scale": 53
+          },
+          "pillarMarks": true
+        },
+        "actor": "a",
+        "guide": false,
+        "match": false
+      },
+      "saved": null
+    },
+    {
+      "id": "078",
+      "name": "第二败 · 手里只剩灰",
+      "group": "烬馆旧址",
+      "description": "枪刚滑离手。低机位留住前景横枪与红缨，中景主角压低身体，手落在枪后的灰土。",
+      "draft": {
+        "name": "第二败 · 手里只剩灰",
+        "description": "枪刚滑离手。低机位留住前景横枪与红缨，中景主角压低身体，手落在枪后的灰土。",
+        "layout": {
+          "a": {
+            "x": 0.3,
+            "y": -48.44,
+            "z": 0,
+            "dir": 175,
+            "pose": "kneel",
+            "joints": {
+              "lean": 72,
+              "twist": 9,
+              "tilt": -7,
+              "nod": 16,
+              "armR": 75,
+              "elbowR": 12,
+              "armL": 83,
+              "elbowL": 22,
+              "hipL": 48,
+              "kneeL": 135,
+              "hipR": 47,
+              "kneeR": 137
+            }
+          },
+          "b": {
+            "x": 4.8,
+            "y": -39,
+            "z": 0,
+            "dir": 190,
+            "pose": "stand",
+            "joints": {
+              "nod": 6
+            }
+          },
+          "c": {
+            "x": -0.38,
+            "y": -51.9,
+            "z": 0.15
+          },
+          "t": {
+            "x": 0.2,
+            "y": -48.65,
+            "z": 0.37
+          },
+          "mm": 28,
+          "stage": "ruin",
+          "incense": "off",
+          "prop": {
+            "x": -1.22,
+            "y": -49.59,
+            "z": 0,
+            "state": "down"
+          },
+          "marks": [],
+          "follow": null,
+          "map": {
+            "x": -0.09,
+            "y": -50.275,
+            "scale": 38.46153846153847
+          },
+          "pillarMarks": true
+        },
+        "actor": "a",
+        "guide": false,
+        "match": false
+      },
+      "saved": null
+    },
+    {
+      "id": "079",
+      "name": "第三声叩首",
+      "group": "今日武馆",
+      "description": "第三声，老人和孩子一起低下去。与第一叩同框同焦，靠肩线同步交代变化。",
+      "draft": {
+        "name": "第三声叩首",
+        "description": "第三声，老人和孩子一起低下去。与第一叩同框同焦，靠肩线同步交代变化。",
+        "layout": {
+          "a": {
+            "x": -0.52,
+            "y": -58.58,
+            "z": 0,
+            "dir": 4,
+            "pose": "kneel",
+            "joints": {
+              "armL": 29,
+              "armR": 30,
+              "elbowL": 70,
+              "elbowR": 75,
+              "swingL": -32,
+              "swingR": -32,
+              "lean": 52,
+              "nod": 22
+            }
+          },
+          "b": {
+            "x": 0.17,
+            "y": -59.7,
+            "z": 0,
+            "dir": -4,
+            "pose": "kneel",
+            "joints": {
+              "armL": 29,
+              "armR": 30,
+              "elbowL": 70,
+              "elbowR": 75,
+              "swingL": -32,
+              "swingR": -32,
+              "lean": 50,
+              "nod": 24
+            }
+          },
+          "c": {
+            "x": -6.2,
+            "y": -58.95,
+            "z": 0.9
+          },
+          "t": {
+            "x": 0,
+            "y": -59,
+            "z": 0.68
+          },
+          "mm": 50,
+          "stage": "today",
+          "incense": "pair",
+          "prop": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "state": "off"
+          },
+          "marks": [],
+          "follow": null,
+          "map": {
+            "x": -3.1,
+            "y": -58.975,
+            "scale": 53
+          },
+          "pillarMarks": true
+        },
+        "actor": "a",
+        "guide": false,
+        "match": false
+      },
+      "saved": null
+    },
+    {
+      "id": "080",
+      "name": "第三败 · 烧尽的馆",
+      "group": "烬馆旧址",
+      "description": "落在第三败的长停顿。主角背朝镜头跪在左近，馆主在远端；中轴梧桐能辨，右近留出一个孩子的位置。",
+      "draft": {
+        "name": "第三败 · 烧尽的馆",
+        "description": "落在第三败的长停顿。主角背朝镜头跪在左近，馆主在远端；中轴梧桐能辨，右近留出一个孩子的位置。",
+        "layout": {
+          "a": {
+            "x": -0.52,
+            "y": -57.9,
+            "z": 0,
+            "dir": 2,
+            "pose": "kneel",
+            "joints": {
+              "lean": 30,
+              "nod": 28,
+              "elbowL": 16,
+              "elbowR": 8
+            }
+          },
+          "b": {
+            "x": 0.46,
+            "y": -47.2,
+            "z": 0,
+            "dir": 182,
+            "pose": "stand",
+            "joints": {
+              "nod": 5,
+              "look": 4
+            }
+          },
+          "c": {
+            "x": 0,
+            "y": -64.85,
+            "z": 1.45
+          },
+          "t": {
+            "x": 0,
+            "y": -34,
+            "z": 1.45
+          },
+          "mm": 28,
+          "stage": "ruin",
+          "incense": "off",
+          "prop": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "state": "off"
+          },
+          "marks": [],
+          "follow": null,
+          "map": {
+            "x": 0,
+            "y": -49.425,
+            "scale": 19.696969696969695
+          },
+          "pillarMarks": true
+        },
+        "actor": "a",
+        "guide": false,
+        "match": false
+      },
+      "saved": null
+    },
+    {
+      "id": "081",
+      "name": "同一座馆 · 三叩已毕",
+      "group": "今日武馆",
+      "description": "与 080 硬切：主角双膝原地，背已经直了，右侧多出小徒弟，视线落到供桌、合照与遗像。",
+      "draft": {
+        "name": "同一座馆 · 三叩已毕",
+        "description": "与 080 硬切：主角双膝原地，背已经直了，右侧多出小徒弟，视线落到供桌、合照与遗像。",
+        "layout": {
+          "a": {
+            "x": -0.52,
+            "y": -57.9,
+            "z": 0,
+            "dir": 4,
+            "pose": "kneel",
+            "joints": {
+              "armL": 29,
+              "armR": 30,
+              "elbowL": 70,
+              "elbowR": 75,
+              "swingL": -32,
+              "swingR": -32,
+              "lean": 3,
+              "nod": 10
+            }
+          },
+          "b": {
+            "x": 1.03,
+            "y": -57.85,
+            "z": 0,
+            "dir": 0,
+            "pose": "kneel",
+            "joints": {
+              "armL": 29,
+              "armR": 30,
+              "elbowL": 70,
+              "elbowR": 75,
+              "swingL": -32,
+              "swingR": -32,
+              "lean": 5,
+              "nod": 7
+            }
+          },
+          "c": {
+            "x": 0,
+            "y": -64.85,
+            "z": 1.45
+          },
+          "t": {
+            "x": 0,
+            "y": -34,
+            "z": 1.45
+          },
+          "mm": 28,
+          "stage": "today",
+          "incense": "pair",
+          "prop": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "state": "off"
+          },
+          "marks": [],
+          "follow": null,
+          "map": {
+            "x": 0,
+            "y": -49.425,
+            "scale": 19.696969696969695
+          },
+          "pillarMarks": true
+        },
+        "actor": "a",
+        "guide": false,
+        "match": false
+      },
+      "saved": null
+    },
+    {
+      "id": "082",
+      "name": "站起上香",
+      "group": "今日武馆",
+      "description": "老人侧身接香。孩子在右后方伸手，老人放低手来接，炉沿在画边交代方向。",
+      "draft": {
+        "name": "站起上香",
+        "description": "老人侧身接香。孩子在右后方伸手，老人放低手来接，炉沿在画边交代方向。",
+        "layout": {
+          "a": {
+            "x": -0.36,
+            "y": -49.98,
+            "z": 0,
+            "dir": 147,
+            "pose": "stand",
+            "joints": {
+              "lean": 12,
+              "nod": 17,
+              "twist": -12,
+              "armR": 45,
+              "elbowR": 34,
+              "armL": 25,
+              "elbowL": 47
+            }
+          },
+          "b": {
+            "x": 0.03,
+            "y": -50.77,
+            "z": 0,
+            "dir": -18,
+            "pose": "stand",
+            "joints": {
+              "lean": 12,
+              "nod": -12,
+              "armR": 76,
+              "elbowR": 40,
+              "armL": 44,
+              "elbowL": 43
+            }
+          },
+          "c": {
+            "x": -5.5,
+            "y": -52.43,
+            "z": 1.28
+          },
+          "t": {
+            "x": -0.14,
+            "y": -50.35,
+            "z": 1.01
+          },
+          "mm": 50,
+          "stage": "today",
+          "incense": "pair",
+          "prop": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "state": "off"
+          },
+          "marks": [],
+          "follow": null,
+          "map": {
+            "x": -2.82,
+            "y": -51.39,
+            "scale": 53
+          },
+          "pillarMarks": true
+        },
+        "actor": "a",
+        "guide": false,
+        "match": false
+      },
+      "saved": null
+    },
+    {
+      "id": "083",
+      "name": "香立住",
+      "group": "今日武馆",
+      "description": "停在手刚离开的一帧。炉沿占下半幅，两支香已立住，手从画左退出；香脚落点接 084。",
+      "draft": {
+        "name": "香立住",
+        "description": "停在手刚离开的一帧。炉沿占下半幅，两支香已立住，手从画左退出；香脚落点接 084。",
+        "layout": {
+          "a": {
+            "x": -0.3,
+            "y": -49.52,
+            "z": 0,
+            "dir": 14,
+            "pose": "stand",
+            "joints": {
+              "lean": 9,
+              "nod": 32,
+              "armR": 94,
+              "elbowR": 51,
+              "armL": 50,
+              "elbowL": 60
+            }
+          },
+          "b": {
+            "x": -1.42,
+            "y": -52,
+            "z": 0,
+            "dir": -15,
+            "pose": "stand",
+            "joints": {
+              "nod": 7
+            }
+          },
+          "c": {
+            "x": 2.33,
+            "y": -50.88,
+            "z": 1.81
+          },
+          "t": {
+            "x": 0.025,
+            "y": -49.05,
+            "z": 1.465
+          },
+          "mm": 90,
+          "stage": "today",
+          "incense": "planted",
+          "prop": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "state": "off"
+          },
+          "marks": [],
+          "follow": null,
+          "map": {
+            "x": 1.1775,
+            "y": -49.965,
+            "scale": 53
+          },
+          "pillarMarks": true
+        },
+        "actor": "a",
+        "guide": false,
+        "match": false
+      },
+      "saved": null
+    },
+    {
+      "id": "084",
+      "name": "枪已入土",
+      "group": "烬馆旧址",
+      "description": "反转落在腿脚上。主角布鞋立在画左，馆主膝盖触灰，红缨枪斜立在右前景。",
+      "draft": {
+        "name": "枪已入土",
+        "description": "反转落在腿脚上。主角布鞋立在画左，馆主膝盖触灰，红缨枪斜立在右前景。",
+        "layout": {
+          "a": {
+            "x": 0.54,
+            "y": -57.35,
+            "z": 0,
+            "dir": 180,
+            "pose": "stand",
+            "joints": {
+              "hipL": 11,
+              "kneeL": 12,
+              "nod": 7
+            }
+          },
+          "b": {
+            "x": -0.05,
+            "y": -59.37,
+            "z": 0,
+            "dir": 5,
+            "pose": "kneel",
+            "joints": {
+              "lean": 23,
+              "nod": 29,
+              "elbowL": 11,
+              "elbowR": 22
+            }
+          },
+          "c": {
+            "x": 0.22,
+            "y": -54.95,
+            "z": 0.38
+          },
+          "t": {
+            "x": -0.08,
+            "y": -59,
+            "z": 0.19
+          },
+          "mm": 35,
+          "stage": "ruin",
+          "incense": "off",
+          "prop": {
+            "x": -0.61,
+            "y": -57.95,
+            "z": 0,
+            "state": "upright",
+            "inclination": 72,
+            "bearing": -8
+          },
+          "marks": [],
+          "follow": null,
+          "map": {
+            "x": 0.07,
+            "y": -56.975,
+            "scale": 53
+          },
+          "pillarMarks": true
+        },
+        "actor": "a",
+        "guide": false,
+        "match": false
+      },
+      "saved": null
+    },
+    {
+      "id": "090",
+      "name": "馆主活着走了",
+      "group": "烬馆旧址",
+      "description": "留在收尾的抬镜。沿 084 的脚架向上摇，主角已离开画幅，馆主在南门前独自走远，枪留在原地。",
+      "draft": {
+        "name": "馆主活着走了",
+        "description": "留在收尾的抬镜。沿 084 的脚架向上摇，主角已离开画幅，馆主在南门前独自走远，枪留在原地。",
+        "layout": {
+          "a": {
+            "x": 7,
+            "y": -68,
+            "z": 0,
+            "dir": 180,
+            "pose": "stand",
+            "joints": {
+              "hipL": 20,
+              "kneeL": 32
+            }
+          },
+          "b": {
+            "x": 0.9,
+            "y": -63.05,
+            "z": 0,
+            "dir": 173,
+            "pose": "stand",
+            "joints": {
+              "lean": 7,
+              "look": 12,
+              "armR": 13,
+              "hipL": 22,
+              "kneeL": 28,
+              "hipR": -12,
+              "kneeR": 12
+            }
+          },
+          "c": {
+            "x": 0.22,
+            "y": -54.95,
+            "z": 0.38
+          },
+          "t": {
+            "x": -0.23,
+            "y": -62.6,
+            "z": 1.33
+          },
+          "mm": 35,
+          "stage": "ruin",
+          "incense": "off",
+          "prop": {
+            "x": -0.61,
+            "y": -57.95,
+            "z": 0,
+            "state": "upright",
+            "inclination": 72,
+            "bearing": -8
+          },
+          "marks": [],
+          "follow": null,
+          "map": {
+            "x": -0.0050000000000000044,
+            "y": -58.775000000000006,
+            "scale": 53
+          },
+          "pillarMarks": true
+        },
+        "actor": "a",
+        "guide": false,
+        "match": false
+      },
+      "saved": null
+    }
+  ]
+}
